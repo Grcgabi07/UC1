@@ -42,6 +42,40 @@ img {
   border-radius: 8px;
 }
 
+/* ===== Grid para imagens do protótipo ===== */
+.prototipo {
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+  max-width: 900px;
+  margin: auto;
+}
+
+.imagens-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.imagens-grid img {
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  object-position: center;
+  margin: 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #f8f9fa;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+  .imagens-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
 footer {
   background-color: #111;
   color: #fff;
