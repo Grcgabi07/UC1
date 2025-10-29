@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Apresentação do Projeto - Mundo Dev</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icone.png" type="image/png">
 </head>
 <body>
   <header>
@@ -33,6 +34,7 @@
       <li>Página inicial com manchete principal e imagem.</li>
       <li>Seções de notícias, eventos e curiosidades.</li>
       <li>Menu de navegação simples e responsivo.</li>
+      <li>Caça palavras e Horóscopo semanal para Devs.</li>
     </ul>
 
     <h3>Requisitos Não Funcionais</h3>
@@ -43,10 +45,19 @@
     </ul>
   </section>
 
-  <section class="protótipo">
+  <section class="prototipo">
     <h3>Protótipo Visual</h3>
     <p>O layout foi desenvolvido inspirado em jornais modernos, com estética minimalista.</p>
-    <img src="mundo-dev.png" alt="Protótipo do jornal Mundo Dev">
+    <img src="" alt="Protótipo do jornal Mundo Dev">
+    <a href="https://raquelpb.github.io/JornalOnline/" class="botao-link">Acessar Jornal Digital</a>
+  </section>
+
+  <section class="sobre">
+    <h3>Sobre o Projeto</h3>
+    <p>
+      O Mundo Dev foi desenvolvido como parte do curso de Front-End, aplicando conceitos de HTML e CSS 
+      para criar uma experiência digital moderna voltada à comunidade de desenvolvedores.
+    </p>
   </section>
 
   <section class="conclusao">
@@ -57,8 +68,37 @@
     </p>
   </section>
 
+  <!-- ===== Termo de Aceitação ===== -->
+  <section class="termo">
+    <h3>Termo de Aceitação</h3>
+    <p>Para confirmar a leitura deste projeto e receber o contrato, clique abaixo:</p>
+
+    <!-- Checkbox invisível para abrir o modal -->
+    <input type="checkbox" id="abrir-termo" class="modal-toggle">
+
+    <!-- Botão -->
+    <label for="abrir-termo" class="botao-termo">Aceitar Termos</label>
+
+    <!-- Modal -->
+    <div class="modal">
+      <div class="modal-caixa">
+        <h3>Confirmação de Aceite</h3>
+        <p>Insira seu e-mail para receber o contrato:</p>
+
+        <!-- Formulário (pode conectar ao Formspree se quiser enviar de verdade) -->
+        <form action="#" method="post">
+          <input type="email" name="email" placeholder="seuemail@exemplo.com" required>
+          <br>
+          <input type="submit" value="Enviar">
+        </form>
+
+        <label for="abrir-termo" class="fechar">Fechar</label>
+      </div>
+    </div>
+  </section>
+
   <footer>
-    <p>Desenvolvido por: - Outubro/2025</p>
+    <p>Desenvolvido por Gabriella, Raquel, Natasha, LeilianeS - Outubro/2025</p>
   </footer>
 </body>
 </html>

@@ -1,4 +1,4 @@
- body {
+body {
   font-family: 'Poppins', sans-serif;
   margin: 0;
   padding: 0;
@@ -7,11 +7,16 @@
   color: #222;
 }
 
+/* ===== Cabeçalho ===== */
 header {
   background-color: #111;
   color: #fff;
   text-align: center;
   padding: 30px 10px;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
 }
 
 section {
@@ -43,4 +48,137 @@ footer {
   text-align: center;
   padding: 15px;
   font-size: 0.9em;
+}
+
+/* ===== Botão Acessar Jornal ===== */
+.botao-link {
+  display: inline-block;
+  background-color: #0a66c2;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.botao-link:hover {
+  background-color: #084a90;
+}
+
+/* ===== Termo de Aceitação ===== */
+.termo {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.botao-termo {
+  display: inline-block;
+  background-color: #0a66c2;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.botao-termo:hover {
+  background-color: #084a90;
+}
+
+/* Checkbox oculto que controla o modal */
+.modal-toggle {
+  display: none;
+}
+
+/* Fundo do modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Exibe o modal quando o checkbox é marcado */
+.modal-toggle:checked + .botao-termo + .modal {
+  display: flex;
+}
+
+/* Caixa do modal */
+.modal-caixa {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 80%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-caixa h3 {
+  color: #0a66c2;
+  margin-bottom: 10px;
+}
+
+.modal-caixa input[type="email"] {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.modal-caixa input[type="submit"] {
+  background-color: #0a66c2;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-caixa input[type="submit"]:hover {
+  background-color: #084a90;
+}
+
+/* Botão de fechar */
+.fechar {
+  display: inline-block;
+  margin-top: 15px;
+  background: #ccc;
+  color: #111;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.fechar:hover {
+  background: #aaa;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  img {
+    width: 100%;
+  }
+
+  .modal-caixa {
+    width: 90%;
+  }
 }
